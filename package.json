@@ -1,0 +1,73 @@
+{
+  "name": "@tradejs/strategy-second-seat",
+  "version": "0.1.0",
+  "description": "Two shared position slots for CupAndHandle and HeadAndShoulders. Uses the PooledRisk trading rules and includes a one-slot research control.",
+  "keywords": [
+    "tradejs",
+    "bybit",
+    "second-seat",
+    "portfolio",
+    "pooled-risk"
+  ],
+  "type": "module",
+  "packageManager": "yarn@4.13.0",
+  "engines": {
+    "node": "24.x"
+  },
+  "files": [
+    "dist",
+    "launch-reports"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./launch-reports/*.json": "./launch-reports/*.json"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "@tradejs/core": "^3.1.30",
+    "@tradejs/strategy-cup-and-handle": "^3.0.8",
+    "@tradejs/strategy-head-and-shoulders": "^3.0.10",
+    "@tradejs/strategy-kit": "^3.0.7",
+    "@tradejs/strategy-pooled-risk": "0.1.1",
+    "@tradejs/types": "^3.1.30",
+    "prettier": "^3.6.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "build": "tsup",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc -p ./tsconfig.json --noEmit",
+    "checks": "yarn format:check && yarn typecheck && yarn build && yarn test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "license": "BUSL-1.1",
+  "peerDependencies": {
+    "@tradejs/core": "^3.1.30",
+    "@tradejs/strategy-cup-and-handle": "^3.0.8",
+    "@tradejs/strategy-head-and-shoulders": "^3.0.10",
+    "@tradejs/strategy-kit": "^3.0.7",
+    "@tradejs/strategy-pooled-risk": "0.1.1",
+    "@tradejs/types": "^3.1.30"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TradeJS-Dev/TradeJS-Strategy-SecondSeat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TradeJS-Dev/TradeJS-Strategy-SecondSeat/issues"
+  },
+  "homepage": "https://tradejs.dev/marketplace/second-seat",
+  "author": "aleksnick (https://github.com/aleksnick)",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts"
+}

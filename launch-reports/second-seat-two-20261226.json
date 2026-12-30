@@ -1,0 +1,24 @@
+{
+  "schema": "tradejs-launch-report/v1",
+  "strategy": "SecondSeat",
+  "candidate": "Two shared slots compared to one shared slot with the same PooledRisk signals",
+  "sourceSha256": "4418d5e2e92006863e174fbad7be1575f4676d364f9b417a3b416ce1f3761272",
+  "metrics": {
+    "trades": 443,
+    "pnl": 632.1874455996142,
+    "maxDrawdown": 89.7648495259765,
+    "maxLossStreak": 5,
+    "profitFactor": 1.3693399517710207,
+    "winRatePercent": 60.496613995485326,
+    "maxDrawdownDurationDays": 105.1875
+  },
+  "researchRiskUsdt": 10,
+  "period": {
+    "start": 1703030400000,
+    "end": 1797638400000
+  },
+  "chart": {
+    "caption": "Two shared positions versus one. Both use 10 USDT risk per entry. The two-slot policy has twice the available risk. Drawdown uses closed trades.",
+    "sha256": "a119dbab2cadbeb9155630763e14011cb4053a875bddc0ac6586a81d8b20b2f4"
+  }
+}
