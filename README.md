@@ -6,6 +6,14 @@ and host-managed reservations from the published
 `@tradejs/strategy-pooled-risk@0.1.1`. Either pattern can occupy both slots
 on different contracts.
 
+> **[Trading risks](https://docs.tradejs.dev/introduction/trading-risks)**
+>
+> Strategy signals and settings do not constitute investment advice.
+> Backtests simulate trades on historical data and cannot guarantee future returns.
+> You can lose your entire trading capital. Leverage magnifies losses.
+> Software errors and connection or exchange failures can disrupt automated orders.
+> You are responsible for your settings, risk limits and trading decisions.
+
 The PooledRisk peer is pinned to `0.1.1` to preserve this two-slot policy.
 Updating it to a release with a different capacity changes SecondSeat's
 behavior and requires a separate review.
@@ -38,8 +46,8 @@ be imported explicitly for a comparison.
 The [saved historical report](launch-reports/second-seat-two-20261226.json)
 and [chart](launch-reports/second-seat-two-20261226.png) compare two shared
 slots with one at 10 USDT requested risk per entry. The two-slot policy has
-twice the available risk. Chart drawdown uses closed trades. These historical
-results do not establish future performance.
+twice the available risk. Chart drawdown uses closed trades. These simulated
+results do not guarantee future returns.
 
 ## Development and releases
 
